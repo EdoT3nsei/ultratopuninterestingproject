@@ -4,6 +4,8 @@ import SecretPage from './components/SecretPage.vue'
 import StepOne from './components/StepOne.vue'
 import StepTwo from './components/StepTwo.vue'
 import StepThree from './components/StepThree.vue'
+import decembre01 from './components/decembre01.vue'
+import decembre02 from './components/decembre02.vue'
 
 const code = ref('')
 const currentPage = ref('home')
@@ -23,8 +25,13 @@ const validateCode = () => {
   } else if (code.value === 'Astrologie'){
     currentPage.value = 'step-three'
     error.value = 'Code incorrect'
-  }
-  {
+  } else if (code.value === 'Vampire Nocturnus'){
+    currentPage.value = 'decembre01'
+    error.value = ''
+  } else if (code.value === 'Duke'){
+    currentPage.value = 'decembre02'
+    error.value = ''
+  }else {
     error.value = 'Code incorrect'
   }
 }
@@ -65,6 +72,8 @@ const goHome = () => {
     <StepOne v-else-if="currentPage === 'step-one'" @go-home="goHome" />
     <StepTwo v-else-if="currentPage === 'step-two'" @go-home="goHome" />
     <StepThree v-else-if="currentPage === 'step-three'" @go-home="goHome" />
+    <decembre01 v-else-if="currentPage === 'decembre01'" @go-home="goHome" />
+    <decembre02 v-else-if="currentPage === 'decembre02'" @go-home="goHome" />
 
   </div>
 </template>
