@@ -6,7 +6,7 @@ defineEmits(['go-home'])
 <template>
   <div class="secret-page">
     <div class="content">
-      <h1>6 décembre 2026</h1>
+      <h1>7 décembre 2026</h1>
       <p>Bien joué ! Une petite faim ?</p>
       
       <div class="secret-content">
