@@ -14,6 +14,7 @@ import decembre07 from './components/calender/decembre07.vue'
 import decembre08 from './components/calender/decembre08.vue'
 import decembre09 from './components/calender/decembre09.vue'
 import decembre10 from './components/calender/decembre10.vue'
+import decembre11 from './components/calender/decembre11.vue'
 
 const code = ref('')
 const currentPage = ref('home')
@@ -80,6 +81,10 @@ const validateCode = () => {
     currentPage.value = 'decembre10'
     error.value = ''
   }
+  else if (code.value === 'BLEU'){
+    currentPage.value = 'decembre11'
+    error.value = ''
+  }
   else {
     error.value = 'Code incorrect'
   }
@@ -131,6 +136,7 @@ const goHome = () => {
     <decembre08 v-else-if="currentPage === 'decembre08'" @go-home="goHome" />
     <decembre09 v-else-if="currentPage === 'decembre09'" @go-home="goHome" />
     <decembre10 v-else-if="currentPage === 'decembre10'" @go-home="goHome" />
+    <decembre11 v-else-if="currentPage === 'decembre11'" @go-home="goHome" />
   </div>
 </template>
 
