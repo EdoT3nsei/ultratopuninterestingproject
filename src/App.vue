@@ -145,7 +145,7 @@ const validateCode = () => {
     currentPage.value = 'decembre20'
     error.value = ''
   }
-  else if (code.value === 'L'){
+  else if (code.value === 'Rotonde'){
     currentPage.value = 'decembre21'
     error.value = ''
   }
